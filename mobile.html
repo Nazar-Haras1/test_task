@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- SECTION: Head — meta, title, styles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Vaccination.ng - COVID-19 Vaccination Made Easy</title>
+    <meta
+      name="description"
+      content="Find the nearest COVID-19 vaccination centre in Nigeria. Schedule your vaccination appointment easily with Vaccination.ng."
+    />
+    <link rel="stylesheet" href="mobile.css" />
+  </head>
+  <body>
+    <!-- SECTION: Main container — all mobile page content -->
+    <main class="mobile" >
+      <!-- SECTION: Hero block — main message, logo, navigation -->
+      <section class="group">
+        <div class="div">
+          <!-- SECTION: Header — hero text, tagline -->
+          <header class="group-2">
+            <!-- Main hero message -->
+            <p class="text-wrapper">Get Vaccinated. Boost your Immune System</p>
+            <!-- Tagline/subtext -->
+            <p class="vaccination-ng-will">
+              Vaccination.ng will help you find the<br />
+              nearest centre for vaccination, in all <br />36 states in Nigeria.
+            </p>
+            <!-- Hero title — highlighted brand -->
+            <h1 class="COVID-vaccination">
+              <span class="span">COVID-19 Vaccination<br />Got Easier With,<br /></span>
+              <span class="text-wrapper-2">Vaccination.ng</span>
+            </h1>
+          </header>
+          <!-- SECTION: Navigation — main CTA buttons -->
+          <nav class="group-3">
+            <!-- Get Vaccine button — main action -->
+            <button class="get-vaccine" type="button" aria-label="Get Vaccine">
+              <span class="text-wrapper-3">Get Vaccine</span>
+            </button>
+            <!-- Help Centre button — support action -->
+            <button class="div-wrapper" type="button" aria-label="Help Centre">
+              <span class="text-wrapper-4">Help Centre</span>
+            </button>
+          </nav>
+        </div>
+        <!-- SECTION: Hero image block — doctor, coronavirus, specialists -->
+        <div class="overlap-wrapper">
+          <div class="overlap">
+            <!-- Main hero image — doctor, expected size: large, lazy load recommended -->
+            <img
+              class="unsplash-wnsewhmhxho"
+              src="../images/vaccine.png"
+              alt="Medical background"
+            />
+            <!-- Decorative doctor icon — small, left side -->
+            <div class="doctor-taking-safety-wrapper">
+              <img
+                class="doctor-taking-safety"
+                src="../images/coronavirusdoc.png"
+                alt="Doctor taking safety measures"
+              />
+            </div>
+            <!-- Decorative coronavirus icon — right side -->
+            <div class="coronavirus-wrapper">
+              <img
+                class="coronavirus"
+                src="../images/coronavirus.png"
+                alt="Coronavirus icon"
+              />
+            </div>
+            <!-- SECTION: Specialists block — images and count -->
+            <div class="group-4">
+              <div class="overlap-group-wrapper">
+                <div class="overlap-group">
+                  <!-- Specialist 1 — profile image -->
+                  <img
+                    class="rectangle"
+                    src="../images/doc1.png"
+                    alt="Specialist 1"
+                  />
+                  <!-- Specialist 2 — profile image -->
+                  <img class="img" src="../images/doc2.png" alt="Specialist 2" />
+                  <!-- Specialist 3 — profile image -->
+                  <img
+                    class="rectangle-2" src="../images/doc3.png" alt="Specialist 3"
+                  />
+                </div>
+              </div>
+              <!-- Specialists count and label -->
+              <div class="group-5">
+                <div class="text-wrapper-5">20+</div>
+                <div class="text-wrapper-6">Specialists</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- SECTION: Branding — logo, menu icon -->
+        <div class="group-6">
+          <div class="group-7">
+            <!-- Brand name -->
+            <div class="text-wrapper-7">Vaccination.ng</div>
+          </div>
+          <!-- Menu icon — for mobile navigation -->
+          <img class="group-8" src="https://c.animaapp.com/oKHX4NqZ/img/group-83@2x.png" alt="Menu icon" />
+        </div>
+        <!-- SECTION: Schedule form — vaccination appointment -->
+        <section class="group-9">
+          <div class="group-10">
+            <!-- Schedule icon — left of title -->
+            <img class="group-11" src="../images/clock.png" alt="Schedule icon" />
+            <!-- Schedule title -->
+            <h2 class="text-wrapper-8">Schedule your Vaccination</h2>
+          </div>
+          <!-- Vaccination scheduling form -->
+          <form class="group-12">
+            <div class="overlap-group-2">
+              <div class="rectangle-3"></div>
+              <div class="rectangle-4"></div>
+              <div class="group-13">
+                <!-- Location field with icon -->
+                <div class="group-14">
+                  <div class="group-15">
+                    <label class="text-wrapper-9" for="location">Location</label>
+                    <select class="text-wrapper-10" id="location" name="location" aria-describedby="location-desc">
+                      <option value="ikeja-lagos">Ikeja Lagos, Nigeria</option>
+                    </select>
+                  </div>
+                  <img class="group-16" src="../images/map_pointer.png" alt="" />
+                </div>
+                <!-- Date field with icon -->
+                <div class="group-17">
+                  <div class="group-15">
+                    <label class="text-wrapper-11" for="date">Date</label>
+                    <input class="text-wrapper-10" type="date" id="date" name="date" value="2022-02-29" />
+                  </div>
+                  <img class="group-16" src="../images/calendar.png" alt="" />
+                </div>
+                <!-- Vaccine type field with icon -->
+                <div class="group-18">
+                  <div class="group-19">
+                    <label class="text-wrapper-12" for="vaccine-type">Vaccine Type</label>
+                    <select class="text-wrapper-13" id="vaccine-type" name="vaccine-type">
+                      <option value="moderna">Moderna</option>
+                    </select>
+                  </div>
+                  <img class="group-20" src="./images/privecy.png" alt="" />
+                </div>
+              </div>
+              <!-- Submit button — schedule form -->
+              <button class="get-vaccine-2" type="submit">
+                <span class="text-wrapper-3">Submit</span>
+              </button>
+            </div>
+          </form>
+        </section>
+      </section>
+      <!-- SECTION: Why get vaccinated — info cards -->
+      <section class="why-get-vaccinated">
+        <div class="overlap-2">
+          <div class="group-21">
+            <!-- Info text — reasons to vaccinate -->
+            <p class="magna-adipiscing-at">
+              Magna adipiscing at elit at ornare lectus<br />nibh lorem. <br />Ac, sed ac lorem pellentesque
+              vestibulum<br />risus matti. <br />In molestie condimentum malesuada non.
+            </p>
+            <!-- Section title -->
+            <h2 class="why-get-vaccinated-2">Why get vaccinated<br />today?</h2>
+          </div>
+          <div class="group-22">
+            <!-- Card: Protects immune system -->
+            <article class="group-wrapper">
+              <div class="group-23">
+                <img
+                  class="group-24"
+                  src="../images/privecy.png"
+                  alt="Immune system protection icon"
+                />
+                <h3 class="protects-your-immune">Protects your immune <br />system against viruses</h3>
+                <p class="velit-ut-consectetur">
+                  Velit ut consectetur mauris, orci amet, <br />faucibus. <br />Sit turpis fringilla ipsum pretium,<br />dictum.
+                  Dolor eget vel nulla lorem ac.
+                </p>
+                <a class="group-25" href="#" aria-label="Read more about immune system protection">
+                  <span class="text-wrapper-14">Read More</span>
+                </a>
+              </div>
+            </article>
+            <!-- Card: Minimize spread -->
+            <article class="group-26">
+              <div class="overlap-group-3">
+                <img
+                  class="group-27"
+                  src="../images/people.png"
+                  alt="Virus spread prevention icon"
+                />
+                <h3 class="text-wrapper-15">Minimize the spread<br />of the Virus</h3>
+                <a class="group-28" href="#" aria-label="Read more about minimizing virus spread">
+                  <span class="text-wrapper-16">Read More</span>
+                </a>
+              </div>
+            </article>
+            <!-- Card: Protect yourself -->
+            <article class="group-29">
+              <div class="overlap-group-3">
+                <img
+                  class="group-30"
+                  src="../images/thermometer.png"
+                  alt="Self protection icon"
+                />
+                <h3 class="text-wrapper-15">Protect yourself</h3>
+                <a class="group-28" href="#" aria-label="Read more about self protection">
+                  <span class="text-wrapper-16">Read More</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION: Get vaccine registration — form, info, status -->
+      <section class="get-vaccine-3">
+        <div class="overlap-3">
+          <div class="unsplash-wrapper">
+            <!-- TODO: Add image or illustration for registration card if needed -->
+          </div>
+          <div class="group-31">
+            <div class="group-32">
+              <div class="overlap-4">
+                <div class="group-33">
+                  <div class="overlap-group-4">
+                    <div class="rectangle-5"></div>
+                    <!-- Vaccine card image — main illustration -->
+                    <img
+                      class="unsplash-kojymq"
+                      src="../images/vaccine3.png"
+                      alt="Vaccination card"
+                    />
+                    <!-- QR code image — secondary illustration -->
+                    <img
+                      class="unsplash-kkrntqcjfw"
+                      src="../images/coronavirus4.png"
+                      alt="QR code"
+                    />
+                  </div>
+                </div>
+                <!-- Verify status button -->
+                <button class="group-34" type="button">
+                  <div class="overlap-5">
+                    <span class="text-wrapper-17">Verify Status</span>
+                  </div>
+                </button>
+                <!-- Registration card title -->
+                <div class="COVID-vaccine">COVID-19<br />Vaccine</div>
+              </div>
+            </div>
+          </div>
+          <!-- Registration title -->
+          <h2 class="get-your-vaccine">Get your vaccine <br />registration today</h2>
+          <!-- Registration form block -->
+          <div class="group-35">
+            <form class="group-36">
+              <!-- Full name field -->
+              <div class="group-37">
+                <label class="text-wrapper-18" for="full-name">Patient's Full Name</label>
+                <div class="group-38">
+                  <div class="overlap-group-5">
+                    <input
+                      class="text-wrapper-19"
+                      type="text"
+                      id="full-name"
+                      name="full-name"
+                      placeholder="Full name"
+                    />
+                  </div>
+                </div>
+              </div>
+              <!-- Phone number field with flag icon -->
+              <div class="group-39">
+                <div class="group-40">
+                  <div class="overlap-group-5">
+                    <input class="text-wrapper-20" type="tel" id="phone" name="phone" placeholder="Phone number" />
+                    <!-- Nigeria flag icon — right of input -->
+                    <img
+                      class="group-41"
+                      src="https://c.animaapp.com/oKHX4NqZ/img/group-47@2x.png"
+                      alt="Nigeria flag"
+                    />
+                  </div>
+                </div>
+                <!-- Verify button — phone number -->
+                <button class="frame" type="button">
+                  <span class="text-wrapper-21">Verify</span>
+                </button>
+                <!-- Mobile number info text -->
+                <div class="group-42">
+                  <label class="text-wrapper-18" for="phone">Mobile Number</label>
+                  <p class="notifications-for">
+                    Notifications for appointment and reminders<br />will be sent to this provided number
+                  </p>
+                </div>
+              </div>
+              <!-- Submit button — registration form -->
+              <button class="frame-2" type="submit">
+                <span class="text-wrapper-22">Submit</span>
+              </button>
+            </form>
+            <!-- Already registered link -->
+            <div class="group-43">
+              <span class="text-wrapper-23">Already registered ?</span>
+              <a class="text-wrapper-24" href="#" aria-label="Check your vaccination status">Check your status</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION: Symptoms — info cards, icons -->
+      <section class="symptoms">
+        <div class="overlap-6">
+          <!-- Symptoms info text -->
+          <p class="adipiscing-nec-etiam">
+            Adipiscing nec etiam tortor elit quisque. <br />Arcu aliquet convallis aenean eu velit.<br />Mi vestibulum,
+            ullamcorper venenatis imperdiet <br />augue arcu donec neque.
+          </p>
+          <div class="group-44">
+            <!-- Symptoms section title -->
+            <div class="text-wrapper-25">Covid-19 Prevention</div>
+            <h2 class="COVID-symptoms">
+              <span class="text-wrapper-2">COVID-19</span>
+              <span class="text-wrapper-26">&nbsp;</span>
+              <span class="span">Symptoms</span>
+            </h2>
+          </div>
+          <!-- Symptoms cards block -->
+          <div class="group-45">
+            <div class="overlap-7">
+              <!-- Main symptoms illustration — person, expected size: large -->
+              <img
+                class="unsplash-ddstdfyw"
+                src="../images/people4.png"
+                alt="Person showing COVID symptoms"
+              />
+              <div class="group-46">
+                <!-- Card: High Fever -->
+                <div class="group-47">
+                  <div class="overlap-8">
+                    <div class="group-48">
+                      <div class="overlap-group-6">
+                        <span class="text-wrapper-27">High Fever</span>
+                      </div>
+                    </div>
+                    <img
+                      class="coronavirus-2"
+                      src="../images/coronavirus.png"
+                      alt="High fever symptom icon"
+                    />
+                  </div>
+                </div>
+                <!-- Card: Loss sense of taste -->
+                <div class="group-49">
+                  <div class="overlap-9">
+                    <div class="group-50">
+                      <div class="overlap-group-7">
+                        <span class="text-wrapper-28">Loss sense of taste</span>
+                      </div>
+                    </div>
+                    <img
+                      class="coronavirus-2"
+                      src="../images/coronavirus.png"
+                      alt="Loss of taste symptom icon"
+                    />
+                  </div>
+                </div>
+                <!-- Card: Difficulty Breathing -->
+                <div class="group-51">
+                  <div class="overlap-9">
+                    <div class="group-50">
+                      <div class="overlap-group-7">
+                        <span class="text-wrapper-29">Difficulty Breathing</span>
+                      </div>
+                    </div>
+                    <img
+                      class="coronavirus-2"
+                      src="../images/coronavirus.png"
+                      alt="Difficulty breathing symptom icon"
+                    />
+                  </div>
+                </div>
+                <!-- Card: Sore Throat -->
+                <div class="group-52">
+                  <div class="overlap-10">
+                    <div class="group-53">
+                      <div class="overlap-group-8">
+                        <span class="text-wrapper-30">Sore Throat</span>
+                      </div>
+                    </div>
+                    <img
+                      class="coronavirus-2"
+                      src="../images/coronavirus.png"
+                      alt="Sore throat symptom icon"
+                    />
+                  </div>
+                </div>
+                <!-- Card: Dry Cough -->
+                <div class="group-54">
+                  <div class="overlap-8">
+                    <div class="group-48">
+                      <div class="overlap-group-6">
+                        <span class="text-wrapper-27">Dry Cough</span>
+                      </div>
+                    </div>
+                    <img
+                      class="coronavirus-2"
+                      src="../images/coronavirus.png"
+                      alt="Dry cough symptom icon"
+                    />
+                  </div>
+                </div>
+                <!-- Card: Loss sense of smell -->
+                <div class="group-55">
+                  <div class="overlap-9">
+                    <div class="group-50">
+                      <div class="overlap-group-7">
+                        <span class="text-wrapper-31">Loss sense of smell</span>
+                      </div>
+                    </div>
+                    <img
+                      class="coronavirus-2"
+                      src="../images/coronavirus.png"
+                      alt="Loss of smell symptom icon"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION: Feedback — testimonials, patient photos -->
+      <section class="feedback">
+        <div class="overlap-11">
+          <div class="overlap-12">
+            <!-- Patient testimonial photos — 3 images, expected size: medium -->
+            <div class="group-56">
+              <img
+                class="unsplash-zemrivoo"
+                src="../images/vaccine2.png"
+                alt="Patient testimonial photo"
+              />
+              <img
+                class="unsplash-2"
+                src="../images/vaccine2.png"
+                alt="Patient testimonial photo"
+              />
+              <img
+                class="unsplash-3"
+                src="../images/vaccine2.png"
+                alt="Patient testimonial photo"
+              />
+            </div>
+            <!-- Testimonials cards block -->
+            <div class="group-57">
+              <!-- Card: Okeowo Lekan -->
+              <article class="group-58">
+                <div class="overlap-group-9">
+                  <blockquote class="got-my-vaccine-very">
+                    "Got my vaccine very close to my house.<br />Was very easy scheduling<br />an appointment."
+                  </blockquote>
+                  <div class="group-59">
+                    <img
+                      class="rectangle-6"
+                      src="../images/people1.png"
+                      alt="Okeowo Lekan profile photo"
+                    />
+                    <div class="group-60">
+                      <cite class="text-wrapper-32">Okeowo Lekan</cite>
+                      <div class="text-wrapper-33">Ikeja, Lagos</div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+              <!-- Card: Oyindamola Maja -->
+              <article class="group-61">
+                <div class="group-62">
+                  <div class="overlap-group-10">
+                    <blockquote class="been-stressing-about">
+                      <span class="text-wrapper-34">"Been stressing about a close centre<br />to get the </span>
+                      <span class="text-wrapper-2">covid-19</span>
+                      <span class="text-wrapper-34"> vaccine, until<br />i tried Vaccination.ng"</span>
+                    </blockquote>
+                    <div class="group-63">
+                      <img
+                        class="rectangle-6"
+                        src="../images/people2.png"
+                        alt="Oyindamola Maja profile photo"
+                      />
+                      <div class="group-64">
+                        <cite class="text-wrapper-35">Oyindamola Maja</cite>
+                        <div class="text-wrapper-36">Badagry, Lagos</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+              <!-- Card: Kafaru Temitope -->
+              <article class="group-65">
+                <div class="group-62">
+                  <div class="overlap-group-11">
+                    <blockquote class="p">
+                      <span class="text-wrapper-34">"Been stressing about a close centre<br />to get the </span>
+                      <span class="text-wrapper-2">covid-19</span>
+                      <span class="text-wrapper-34"> vaccine, until<br />i tried Vaccination.ng"</span>
+                    </blockquote>
+                    <div class="group-66">
+                      <img
+                        class="rectangle-6"
+                        src="../images/people3.png"
+                        alt="Kafaru Temitope profile photo"
+                      />
+                      <div class="group-67">
+                        <cite class="text-wrapper-37">Kafaru Temitope</cite>
+                        <div class="text-wrapper-38">Obanikoro, Lagos</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <!-- Feedback section info and title -->
+          <div class="group-68">
+            <p class="adipiscing-nec-etiam-2">
+              Adipiscing nec etiam tortor elit quisque. <br />Arcu aliquet convallis aenean eu velit.<br />Mi
+              vestibulum, ullamcorper venenatis<br />
+              imperdiet augue arcu ue.
+            </p>
+            <div class="text-wrapper-39">FEEDBACK</div>
+            <h2 class="text-wrapper-40">What our Patients Think</h2>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION: Footer — contact, email form, social links -->
+      <footer class="footer">
+        <div class="overlap-13">
+          <!-- Footer background image — decorative, full width -->
+          <img
+            class="unsplash-sfdofjxtxhe"
+            src="../images/bg.png"
+            alt="Footer background"
+          />
+          <!-- Email form block -->
+          <div class="group-69">
+            <div class="overlap-14">
+              <div class="group-70">
+                <!-- Email form info text -->
+                <p class="text-wrapper-41">Please do enter your email address below</p>
+                <h3 class="text-wrapper-42">Get a quote</h3>
+              </div>
+              <!-- Email input form -->
+              <form class="group-71">
+                <div class="overlap-15">
+                  <div class="group-72">
+                    <div class="overlap-group-12">
+                      <input
+                        class="text-wrapper-43"
+                        type="email"
+                        placeholder="lenux.ng@gmail.com"
+                        aria-label="Email address"
+                      />
+                    </div>
+                  </div>
+                  <!-- Submit button — email form -->
+                  <button type="submit" aria-label="Submit email">
+                    <img class="group-73" src="https://c.animaapp.com/oKHX4NqZ/img/group-76@2x.png" alt="Submit" />
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <!-- Footer branding and navigation -->
+          <div class="footer-text">
+            <div class="group-74">
+              <!-- Brand name in footer -->
+              <div class="text-wrapper-44">Vaccination.ng</div>
+              <!-- Decorative line under logo -->
+              <img class="line-2" src="https://c.animaapp.com/oKHX4NqZ/img/line-1-1.svg" alt="" />
+            </div>
+            <!-- Footer navigation links -->
+            <nav class="frame-3">
+              <div class="group-75">
+                <a class="text-wrapper-5" href="#" aria-label="Home">Home</a>
+              </div>
+              <a class="text-wrapper-45" href="#" aria-label="Services">Services</a>
+              <a class="text-wrapper-45" href="#" aria-label="Schedule">Schedule</a>
+              <a class="text-wrapper-45" href="#" aria-label="Contact us">Contact us</a>
+            </nav>
+            <!-- Social media links — icons block -->
+            <img class="group-76" src="https://c.animaapp.com/oKHX4NqZ/img/group-81@2x.png" alt="Social media links" />
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

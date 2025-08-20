@@ -1,0 +1,2482 @@
+@import url("https://fonts.googleapis.com/css?family=Montserrat:400,800,500,700,600");
+
+.desktop {
+  display: flex;
+  flex-direction: column;
+  width: 1443px;
+  height: 1024px;
+  align-items: flex-start;
+  position: relative;
+}
+
+.desktop .overlap-wrapper {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1024px;
+  background-color: #ffffff;
+}
+
+.desktop .overlap {
+  position: relative;
+  width: 1440px;
+  height: 1024px;
+  background-color: #0a143b;
+  background-image: url("images/bg.png");
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .header {
+  position: absolute;
+  width: 1299px;
+  height: 69px;
+  top: 41px;
+  left: 72px;
+  background-color: transparent;
+}
+
+.desktop .group {
+  position: absolute;
+  width: 253px;
+  height: 44px;
+  top: 9px;
+  left: 0;
+}
+
+.desktop .companys_name {
+  display: flex;
+  justify-content: space-between; /* рівномірно */
+  align-items: center;
+  background: rgba(255, 255, 255, 0.50);  height: 150px;
+  width: 100%; 
+}
+
+.desktop .vaccine-types-smaller {
+   flex: 1;         /* кожна картинка займає рівну частину */
+  max-width: 25%;  /* щоб 4 картинки займали весь ряд */
+  height: auto;    /* пропорційна висота */
+  object-fit: contain; /* щоб не обрізало */
+  padding: 0 10px;
+}
+
+
+
+.desktop .text-wrapper {
+  top: 0;
+  color: #ffffff;
+  font-size: 32px;
+  position: absolute;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .line {
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  top: 41px;
+  left: 0;
+}
+
+.desktop .frame {
+  gap: 25px;
+  top: 17px;
+  left: 401px;
+  display: inline-flex;
+  align-items: flex-start;
+  position: absolute;
+}
+
+.desktop .div {
+  position: relative;
+  width: 78px;
+  height: 44px;
+}
+
+.desktop .text-wrapper-2 {
+  font-weight: 700;
+  color: #ffffff;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .ellipse {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: 34px;
+  left: 33px;
+  background-color: #17c2ec;
+  border-radius: 5px;
+}
+
+.desktop .text-wrapper-3 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #ffffff80;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div-wrapper {
+  gap: 10px;
+  padding: 20px 26px;
+  top: 0;
+  left: 1080px;
+  background-color: #c4c4c41a;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+  display: inline-flex;
+  align-items: flex-start;
+  position: absolute;
+}
+
+.desktop .text-wrapper-4 {
+  margin-top: -1.00px;
+  position: relative;
+  width: fit-content;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .overlap-group {
+  position: absolute;
+  width: 1299px;
+  height: 814px;
+  top: 210px;
+  left: 70px;
+}
+
+.desktop .group-2 {
+  position: absolute;
+  width: 611px;
+  height: 354px;
+  top: 1px;
+  left: 0;
+}
+
+.desktop .p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .vaccination-ng-will {
+  top: 296px;
+  color: #ffffffb2;
+  font-size: 24px;
+  position: absolute;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .overlap-group-2 {
+  position: absolute;
+  width: 552px;
+  height: 177px;
+  top: 69px;
+  left: 0;
+}
+
+.desktop .COVID-vaccination {
+  top: 0;
+  left: 0;
+  font-weight: 400;
+  color: transparent;
+  font-size: 48px;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .span {
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.desktop .text-wrapper-5 {
+  font-weight: 800;
+  color: #17c2ec;
+}
+
+.desktop .group-3 {
+  position: absolute;
+  width: 420px;
+  height: 69px;
+  top: 405px;
+  left: 0;
+}
+
+.desktop .get-vaccine {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px 25px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #17c2ec;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .text-wrapper-6,
+.desktop .text-wrapper-7 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px; 
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  justify-content: center; 
+  text-align: center;
+  white-space: nowrap;
+
+}
+
+.desktop .get-vaccine-2 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px 25px;
+  position: absolute;
+  top: 0;
+  left: 220px;
+  background-color: #c4c4c41a;
+  border-radius: 20px;
+  border: 2px solid;
+  border-color: #17c2ec;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+
+
+.desktop .overlap-2 {
+  position: absolute;
+  width: 1299px;
+  height: 814px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .group-4 {
+  position: absolute;
+  width: 1299px;
+  height: 220px;
+  top: 594px;
+  left: 0;
+}
+
+.desktop .group-5 {
+  position: absolute;
+  width: 408px;
+  height: 50px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .img {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  width: 336px;
+  top: 12px;
+  left: 70px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .overlap-group-wrapper {
+  position: absolute;
+  width: 1299px;
+  height: 160px;
+  top: 60px;
+  left: 0;
+}
+
+.desktop .overlap-group-3 {
+  position: relative;
+  height: 160px;
+  border-radius: 20px 20px 0px 0px;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  width: 1299px;
+  height: 150px;
+  top: 10px;
+  left: 0;
+  background-color: #c4c4c41a;
+  border-radius: 20px 20px 0px 0px;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  width: 1299px;
+  height: 160px;
+  top: 0;
+  left: 0;
+  background-color: #c4c4c40d;
+  border-radius: 20px 20px 0px 0px;
+}
+
+.desktop .group-6 {
+  position: absolute;
+  width: 940px;
+  height: 58px;
+  top: 56px;
+  left: 40px;
+}
+
+.desktop .group-7 {
+  position: absolute;
+  width: 317px;
+  height: 58px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .group-8 {
+  position: absolute;
+  width: 251px;
+  height: 58px;
+  top: 0;
+  left: 70px;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  width: 108px;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #ffffff80;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  width: 247px;
+  top: 29px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-9 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  top: 4px;
+  left: 0;
+}
+
+.desktop .group-10 {
+  position: absolute;
+  width: 291px;
+  height: 58px;
+  top: 0;
+  left: 367px;
+}
+
+.desktop .group-11 {
+  width: 225px;
+  position: absolute;
+  height: 58px;
+  top: 0;
+  left: 70px;
+}
+
+.desktop .text-wrapper-11 {
+  width: 60px;
+  font-weight: 600;
+  color: #ffffff80;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  width: 221px;
+  top: 29px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-12 {
+  position: absolute;
+  width: 233px;
+  height: 58px;
+  top: 0;
+  left: 707px;
+}
+
+.desktop .group-13 {
+  width: 167px;
+  position: absolute;
+  height: 58px;
+  top: 0;
+  left: 70px;
+}
+
+.desktop .text-wrapper-13 {
+  width: 163px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #ffffff80;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  width: 137px;
+  top: 29px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .get-vaccine-3 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px 25px;
+  position: absolute;
+  top: 50px;
+  left: 1117px;
+  background-color: #17c2ec;
+  border-radius: 20px;
+}
+
+.desktop .group-14 {
+  position: absolute;
+  width: 622px;
+  height: 617px;
+  top: 0;
+  left: 677px;
+}
+
+.desktop .overlap-3 {
+  position: relative;
+  height: 617px;
+}
+
+.desktop .unsplash-wnsewhmhxho {
+  position: absolute;
+  width: 532px;
+  height: 571px;
+  top: 0;
+  left: 50px;
+  object-fit: cover;
+}
+
+.desktop .doctor-taking-safety-wrapper {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  top: 236px;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #0000001a;
+}
+
+.desktop .doctor-taking-safety {
+  position: absolute;
+  width: 80px;
+  height: 65px;
+  top: 17px;
+  left: 12px;
+}
+
+.desktop .coronavirus-wrapper {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  top: 236px;
+  left: 522px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #0000001a;
+}
+
+.desktop .coronavirus {
+  position: absolute;
+  width: 80px;
+  height: 73px;
+  top: 13px;
+  left: 13px;
+}
+
+.desktop .group-15 {
+  position: absolute;
+  width: 374px;
+  height: 100px;
+  top: 517px;
+  left: 0;
+  background-color: #c4c4c433;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #0000001a, 0px 4px 4px #00000040;
+}
+
+.desktop .group-16 {
+  position: absolute;
+  width: 167px;
+  height: 60px;
+  top: 20px;
+  left: 20px;
+}
+
+.desktop .overlap-group-4 {
+  position: relative;
+  height: 60px;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 0;
+  left: 0;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 0;
+  left: 55px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 0;
+  left: 107px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.desktop .group-17 {
+  position: absolute;
+  width: 138px;
+  height: 51px;
+  top: 26px;
+  left: 207px;
+}
+
+.desktop .overlap-4 {
+  position: relative;
+  width: 134px;
+  height: 51px;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-18 {
+  position: relative;
+  width: 1443px;
+  height: 4577px;
+}
+
+.desktop .vaccine-types {
+  width: 1440px;
+  height: 150px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-5 {
+  position: absolute;
+  width: 1440px;
+  height: 1260px;
+  top: 150px;
+  left: 0;
+}
+
+.desktop .results {
+  position: absolute;
+  width: 1440px;
+  height: 466px;
+  top: 0;
+  left: 0;
+  background-image: url(https://c.animaapp.com/mehqut26AfbNJ3/img/unsplash-sfdofjxtxhe.svg);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .group-19 {
+  position: relative;
+  width: 1299px;
+  height: 341px;
+  top: 62px;
+  left: 71px;
+}
+
+.desktop .overlap-6 {
+  position: relative;
+  width: 1301px;
+  height: 341px;
+}
+
+.desktop .rectangle-6 {
+  position: absolute;
+  width: 1299px;
+  height: 340px;
+  top: 1px;
+  left: 0;
+  background-color: #c4c4c41a;
+  border-radius: 20px;
+}
+
+.desktop .group-20 {
+  position: absolute;
+  width: 1301px;
+  height: 101px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-group-5 {
+  position: relative;
+  width: 1299px;
+  height: 101px;
+  background-color: #c4c4c40d;
+  border-radius: 20px 20px 0px 0px;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  top: 36px;
+  left: 93px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-21 {
+  position: absolute;
+  width: 1115px;
+  height: 70px;
+  top: 240px;
+  left: 93px;
+
+  display: flex;
+  justify-content: center;   /* по центру горизонтально */
+  align-items: center;       /* по центру вертикально */
+  text-align: center;
+}
+
+.desktop .need-a-certificate-wrapper {
+  width: 100%;
+  height: 100%;
+  background-color: #c4c4c40d;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;   /* центр по горизонталі */
+  align-items: center;       /* центр по вертикалі */
+}
+
+.desktop .need-a-certificate {
+  /* прибираємо абсолютне позиціонування */
+  position: static;
+  margin: 0;
+
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-17 {
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-18 {
+  text-decoration: underline;
+}
+
+
+.desktop .group-22 {
+  position: absolute;
+  width: 1113px;
+  height: 69px;
+  top: 136px;
+  left: 93px;
+}
+
+.desktop .group-23 {
+  position: absolute;
+  width: 452px;
+  height: 69px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-group-6 {
+  position: relative;
+  width: 450px;
+  height: 69px;
+  border-radius: 20px;
+  flex-shrink: 0;
+
+}
+
+.desktop .text-wrapper-19 {
+  padding: 0.75rem 1rem !important; 
+  font-size: 24px !important;
+  color: #FFF !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+}
+
+.desktop .text-wrapper-19::placeholder {
+  color: #ffffff !important;
+  font-size: 24px !important;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  width: 450px;
+  height: 69px;
+  top: 0;
+  left: 0;
+  border-radius: 20px;
+  border: 3px solid;
+  border-color: #17c2ec;
+}
+
+.desktop .group-24 {
+  position: absolute;
+  width: 452px;
+  height: 69px;
+  top: 0;
+  left: 470px;
+}
+
+.desktop .text-wrapper-20 {
+  padding: 0.75rem 1rem !important; 
+  font-size: 24px !important;
+  color: rgba(255, 255, 255, 0.50) !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+}
+
+.desktop .text-wrapper-19::placeholder {
+  color: #ffffff !important;
+  font-size: 24px !important;
+}
+
+.desktop .rectangle-8 {
+  position: absolute;
+  width: 450px;
+  height: 69px;
+  top: 0;
+  left: 0;
+  border-radius: 20px;
+  border: 3px solid;
+  border-color: #c4c4c426;
+}
+
+.desktop .get-vaccine-4 {
+  display: flex;
+  width: 173px;
+  
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 20px 25px;
+  position: absolute;
+  top: 0;
+  left: 940px;
+  background-color: #c4c4c41a;
+  border-radius: 20px;
+  border: 3px solid;
+  border-color: #17c2ec;
+}
+
+.desktop .text-wrapper-21 {
+  margin-top: -3.00px;
+  position: relative;
+  width: fit-content;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .why-get-vaccinated {
+  position: absolute;
+  width: 1440px;
+  height: 794px;
+  top: 465px;
+  left: 0;
+  background-image: url(https://c.animaapp.com/mehqut26AfbNJ3/img/unsplash-sfdofjxtxhe.svg);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .group-25 {
+  position: absolute;
+  width: 1300px;
+  height: 118px;
+  top: 58px;
+  left: 71px;
+}
+
+.desktop .magna-adipiscing-at {
+  position: absolute;
+  width: 537px;
+  top: 0;
+  left: 759px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: #ffffff80;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .why-get-vaccinated-2 {
+  position: absolute;
+  width: 504px;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 47.9px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-26 {
+  position: absolute;
+  width: 1296px;
+  height: 499px;
+  top: 216px;
+  left: 71px;
+}
+
+.desktop .group-wrapper {
+  position: absolute;
+  width: 449px;
+  height: 499px;
+  top: 0;
+  left: 0;
+  background-color: #c4c4c433;
+}
+
+.desktop .group-27 {
+  position: relative;
+  width: 357px;
+  height: 385px;
+  top: 40px;
+  left: 40px;
+}
+
+.desktop .group-28 {
+  position: absolute;
+  width: 108px;
+  height: 108px;
+  top: 0;
+  left: -4px;
+}
+
+.desktop .protects-your-immune {
+  position: absolute;
+  width: 288px;
+  top: 140px;
+  left: 1px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .velit-ut-consectetur {
+  position: absolute;
+  width: 352px;
+  top: 228px;
+  left: 1px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-29 {
+  position: absolute;
+  width: 144px;
+  height: 30px;
+  top: 355px;
+  left: 0;
+}
+
+.desktop .text-wrapper-22 {
+  position: absolute;
+  width: 102px;
+  top: 4px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .arrow-right {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  top: 0;
+  left: 112px;
+}
+
+.desktop .group-30 {
+  position: absolute;
+  width: 351px;
+  height: 349px;
+  top: 150px;
+  left: 524px;
+}
+
+.desktop .overlap-group-7 {
+  position: relative;
+  width: 349px;
+  height: 349px;
+  border-radius: 49.9px;
+  border: 2.99px solid;
+  border-color: #ffffff80;
+}
+
+.desktop .group-31 {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  top: 37px;
+  left: 34px;
+}
+
+.desktop .minimize-the-spread {
+  position: absolute;
+  width: 256px;
+  top: 147px;
+  left: 37px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-32 {
+  position: absolute;
+  width: 144px;
+  height: 30px;
+  top: 257px;
+  left: 37px;
+}
+
+.desktop .text-wrapper-23 {
+  position: absolute;
+  width: 102px;
+  top: 4px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff80;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-33 {
+  position: absolute;
+  width: 351px;
+  height: 349px;
+  top: 150px;
+  left: 947px;
+}
+
+.desktop .text-wrapper-24 {
+  position: absolute;
+  width: 201px;
+  top: 147px;
+  left: 37px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .get-vaccine-5 {
+  position: absolute;
+  width: 1442px;
+  height: 750px;
+  top: 1410px;
+  left: 0;
+}
+
+.desktop .overlap-7 {
+  position: relative;
+  width: 1440px;
+  height: 750px;
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .group-34 {
+  position: absolute;
+  width: 401px;
+  height: 575px;
+  top: 75px;
+  left: 965px;
+}
+
+.desktop .overlap-8 {
+  position: relative;
+  width: 403px;
+  height: 575px;
+}
+
+.desktop .group-35 {
+  position: absolute;
+  width: 403px;
+  height: 575px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-group-8 {
+  position: relative;
+  width: 401px;
+  height: 575px;
+}
+
+.desktop .rectangle-9 {
+  position: absolute;
+  width: 380px;
+  height: 550px;
+  top: 25px;
+  left: 21px;
+  background-color: #0a143b;
+  border-radius: 20px;
+}
+
+.desktop .unsplash-kojymq {
+  position: absolute;
+  width: 377px;
+  height: 480px;
+  top: 95px;
+  left: 21px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .COVID-vaccine {
+  top: 65px;
+  left: 153px;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .unsplash {
+  position: absolute;
+  width: 98px;
+  height: 95px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .group-36 {
+  position: absolute;
+  width: 202px;
+  height: 50px;
+  top: 465px;
+  left: 111px;
+border-radius: 10px;
+background: rgba(196, 196, 196, 0.25);
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.desktop .overlap-9 {
+  position: relative;
+  width: 200px;
+  height: 50px;
+  background-color: #c4c4c440;
+  border-radius: 10px;
+}
+
+.desktop .text-wrapper-25 {
+  position: absolute;
+  top: 13px;
+  left: 33px;
+  font-size: 20px;
+  text-align: center;
+  white-space: nowrap;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .get-your-vaccine {
+  position: absolute;
+  top: 40px;
+  left: 71px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-37 {
+  position: absolute;
+  width: 652px;
+  height: 455px;
+  top: 198px;
+  left: 70px;
+}
+
+.desktop .group-38 {
+  position: absolute;
+  width: 652px;
+  height: 119px;
+  top: 0;
+  left: 2px;
+}
+
+.desktop .text-wrapper-26 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-39 {
+  position: absolute;
+  width: 652px;
+  height: 70px;
+  top: 49px;
+  left: 0;
+}
+
+.desktop .overlap-group-9 {
+  position: relative;
+  width: 650px;
+  height: 70px;
+  background-color: #0a143b26;
+  border-radius: 20px;
+}
+
+
+.desktop .text-wrapper-27 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;              /* забираємо синю рамку */
+  background: transparent;
+  padding-left: 30px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  font-size: 22px;
+  color: #000;
+}
+
+.desktop .group-40 {
+  position: absolute;
+  width: 652px;
+  height: 187px;
+  top: 159px;
+  left: 0;
+}
+
+.desktop .group-41 {
+  position: absolute;
+  width: 402px;
+  height: 70px;
+  top: 117px;
+  left: 0;
+}
+
+.desktop .overlap-group-10 {
+  display: flex;
+  flex-direction: row;  /* елементи зліва направо */
+  align-items: center;
+  gap: 15px;
+  width: 400px;
+  height: 70px;
+  background-color: #0a143b26;
+  border-radius: 20px;
+  padding: 0 15px;
+}
+
+.desktop .text-wrapper-28 {
+  flex: 1; /* займати весь простір після картинки */
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  font-size: 22px;
+  color: #000;
+}
+
+
+.desktop .text-wrapper-27::placeholder,
+.desktop .text-wrapper-28::placeholder {
+  color: #00000040;
+  font-size: 22px;
+}
+
+.desktop .group-42 {
+  order: 0; /* картинка завжди перша */
+}
+
+.desktop .text-wrapper-28 {
+  order: 1; /* текст завжди після картинки */
+}
+
+.desktop .frame-2 {
+  gap: 10px;
+  padding: 20px 70px;
+  top: 117px;
+  left: 436px;
+  background-color: #17c2ec;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: flex-start;
+  position: absolute;
+}
+
+.desktop .group-43 {
+  position: absolute;
+  width: 656px;
+  height: 9px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .notifications-for {
+  position: absolute;
+  top: 49px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #00000080;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-bottom: -40px;
+}
+
+.desktop .frame-3 {
+  gap: 10px;
+  padding: 20px 279px;
+  top: 386px;
+  left: 0;
+  background-color: #17c2ec;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: flex-start;
+  position: absolute;
+}
+
+.desktop .group-44 {
+  position: absolute;
+  width: 447px;
+  height: 24px;
+  top: 693px;
+  left: 178px;
+}
+
+.desktop .text-wrapper-29 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #00000080;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-30 {
+  position: absolute;
+  top: 0;
+  left: 253px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .symptoms {
+  position: absolute;
+  width: 1442px;
+  height: 983px;
+  top: 2160px;
+  left: 3px;
+}
+
+.desktop .overlap-10 {
+  position: relative;
+  width: 1440px;
+  height: 983px;
+}
+
+.desktop .unsplash-sfdofjxtxhe {
+  position: absolute;
+  width: 1440px;
+  height: 981px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .adipiscing-nec-etiam {
+  position: absolute;
+  top: 215px;
+  left: 242px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #ffffff80;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-45 {
+  position: absolute;
+  width: 526px;
+  height: 108px;
+  top: 67px;
+  left: 458px;
+  text-align: center;
+}
+
+.desktop .text-wrapper-31 {
+  top: 0;
+  left: 136px;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .COVID-symptoms {
+  top: 49px;
+  left: 0;
+  font-weight: 400;
+  color: transparent;
+  font-size: 48px;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-32 {
+  font-weight: 800;
+  color: #000000;
+}
+
+.desktop .group-46 {
+  position: absolute;
+  width: 1367px;
+  height: 531px;
+  top: 452px;
+  left: 27px;
+}
+
+.desktop .overlap-11 {
+  position: relative;
+  height: 531px;
+}
+
+.desktop .unsplash-ddstdfyw {
+  position: absolute;
+  width: 708px;
+  height: 531px;
+  top: 0;
+  left: 337px;
+}
+
+.desktop .group-47 {
+  position: absolute;
+  width: 1367px;
+  height: 464px;
+  top: 19px;
+  left: 0;
+}
+
+.desktop .group-48 {
+  position: absolute;
+  width: 317px;
+  height: 100px;
+  top: 183px;
+  left: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .overlap-group-11 {
+  position: relative;
+  width: 319px;
+  height: 108px;
+  left: -4px;
+}
+
+.desktop .rectangle-10 {
+  position: absolute;
+  width: 300px;
+  height: 70px;
+  top: 15px;
+  left: 19px;
+  background-color: #c4c4c433;
+  border-radius: 10px;
+}
+
+.desktop .text-wrapper-33 {
+  position: absolute;
+  top: 38px;
+  left: 104px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #17c2ec;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .coronavirus-2 {
+  position: absolute;
+  width: 108px;
+  height: 108px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .group-49 {
+  position: absolute;
+  width: 317px;
+  height: 100px;
+  top: 0;
+  left: 150px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .text-wrapper-34 {
+  position: absolute;
+  top: 38px;
+  left: 146px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #17c2ec;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-50 {
+  position: absolute;
+  width: 317px;
+  height: 100px;
+  top: 364px;
+  left: 0;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .text-wrapper-35 {
+  position: absolute;
+  top: 38px;
+  left: 148px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #17c2ec;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-51 {
+  position: absolute;
+  width: 317px;
+  height: 100px;
+  top: 364px;
+  left: 1052px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .text-wrapper-36 {
+  position: absolute;
+  top: 38px;
+  left: 143px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #17c2ec;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-52 {
+  position: absolute;
+  width: 344px;
+  height: 100px;
+  top: 198px;
+  left: 990px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .overlap-12 {
+  position: relative;
+  width: 346px;
+  height: 108px;
+  left: -4px;
+}
+
+.desktop .rectangle-11 {
+  width: 327px;
+  position: absolute;
+  height: 70px;
+  top: 15px;
+  left: 19px;
+  background-color: #c4c4c433;
+  border-radius: 10px;
+}
+
+.desktop .text-wrapper-37 {
+  position: absolute;
+  top: 38px;
+  left: 121px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #17c2ec;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-53 {
+  position: absolute;
+  width: 380px;
+  height: 100px;
+  top: 0;
+  left: 899px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .overlap-13 {
+  position: relative;
+  width: 382px;
+  height: 108px;
+  left: -4px;
+}
+
+.desktop .rectangle-12 {
+  width: 363px;
+  position: absolute;
+  height: 70px;
+  top: 15px;
+  left: 19px;
+  background-color: #c4c4c433;
+  border-radius: 10px;
+}
+
+.desktop .text-wrapper-38 {
+  position: absolute;
+  top: 38px;
+  left: 130px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  color: #17c2ec;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .overlap-14 {
+  position: absolute;
+  width: 1442px;
+  height: 1434px;
+  top: 3143px;
+  left: 1px;
+}
+
+.desktop .feedback {
+  width: 1442px;
+  height: 934px;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.desktop .overlap-15 {
+  position: relative;
+  width: 1440px;
+  height: 934px;
+}
+
+.desktop .rectangle-13 {
+  position: absolute;
+  width: 1440px;
+  height: 750px;
+  top: 0;
+  left: 0;
+  background-color: #ffffff80;
+}
+
+.desktop .unsplash-ymkctpwirw {
+  position: absolute;
+  width: 1440px;
+  height: 934px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .group-54 {
+  position: absolute;
+  width: 1184px;
+  height: 479px;
+  top: 205px;
+  left: 128px;
+}
+
+.desktop .unsplash-zemrivoo {
+  position: absolute;
+  width: 294px;
+  height: 479px;
+  top: 0;
+  left: 443px;
+}
+
+.desktop .unsplash-2 {
+  left: 0;
+  position: absolute;
+  width: 294px;
+  height: 479px;
+  top: 0;
+}
+
+.desktop .unsplash-3 {
+  left: 890px;
+  position: absolute;
+  width: 294px;
+  height: 479px;
+  top: 0;
+}
+
+.desktop .adipiscing-nec-etiam-2 {
+  position: absolute;
+  top: 205px;
+  left: 243px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #00000080;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-55 {
+  position: absolute;
+  width: 1305px;
+  height: 250px;
+  top: 363px;
+  left: 74px;
+}
+
+.desktop .group-56 {
+  position: absolute;
+  width: 402px;
+  height: 250px;
+  top: 0;
+  left: 445px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.desktop .overlap-group-12 {
+  position: relative;
+  width: 400px;
+  height: 250px;
+  background-color: #17c2ec;
+  border-radius: 20px;
+}
+
+.desktop .got-my-vaccine-very {
+  position: absolute;
+  top: 140px;
+  left: 19px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #ffffffbf;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-57 {
+  position: absolute;
+  width: 278px;
+  height: 70px;
+  top: 30px;
+  left: 30px;
+}
+
+.desktop .rectangle-14 {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  top: 0;
+  left: 0;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .group-58 {
+  position: absolute;
+  width: 192px;
+  height: 51px;
+  top: 19px;
+  left: 90px;
+}
+
+.desktop .text-wrapper-39 {
+  top: 0;
+  left: 0;
+  font-weight: 700;
+  text-align: center;
+  position: absolute;
+  font-family: "Montserrat", Helvetica;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-40 {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffffbf;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-59 {
+  position: absolute;
+  width: 400px;
+  height: 250px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .group-60 {
+  width: 402px;
+  height: 250px;
+}
+
+.desktop .overlap-group-13 {
+  position: relative;
+  width: 400px;
+  height: 250px;
+  background-color: #c4c4c480;
+  border-radius: 20px;
+}
+
+.desktop .been-stressing-about {
+  position: absolute;
+  top: 140px;
+  left: 34px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: transparent;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-41 {
+  color: #00000099;
+}
+
+.desktop .text-wrapper-42 {
+  color: #17c2ec;
+}
+
+.desktop .group-61 {
+  position: absolute;
+  width: 310px;
+  height: 70px;
+  top: 30px;
+  left: 30px;
+}
+
+.desktop .group-62 {
+  position: absolute;
+  width: 224px;
+  height: 51px;
+  top: 11px;
+  left: 90px;
+}
+
+.desktop .text-wrapper-43 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-44 {
+  position: absolute;
+  top: 34px;
+  left: 1px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #00000080;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-63 {
+  position: absolute;
+  width: 400px;
+  height: 250px;
+  top: 0;
+  left: 905px;
+}
+
+.desktop .group-64 {
+  position: absolute;
+  width: 299px;
+  height: 70px;
+  top: 30px;
+  left: 30px;
+}
+
+.desktop .group-65 {
+  position: absolute;
+  width: 213px;
+  height: 51px;
+  top: 11px;
+  left: 90px;
+}
+
+.desktop .text-wrapper-45 {
+  position: absolute;
+  top: 34px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #00000080;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-66 {
+  position: absolute;
+  width: 633px;
+  height: 108px;
+  top: 57px;
+  left: 406px;
+}
+
+.desktop .text-wrapper-46 {
+  left: 244px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #17c2ec;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 0;
+}
+
+.desktop .text-wrapper-47 {
+  position: absolute;
+  top: 49px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .footer {
+  position: absolute;
+  width: 1440px;
+  height: 715px;
+  top: 719px;
+  left: 1px;
+  background-color: transparent;
+}
+
+.desktop .overlap-16 {
+  position: relative;
+  width: 1440px;
+  height: 715px;
+}
+
+.desktop .unsplash-sfdofjxtxhe-2 {
+  position: absolute;
+  width: 1440px;
+  height: 500px;
+  top: 215px;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .group-67 {
+  position: absolute;
+  width: 1067px;
+  height: 435px;
+  top: 0;
+  left: 193px;
+  background-color: #c4c4c426;
+  border-radius: 50px;
+}
+
+.desktop .overlap-17 {
+  position: relative;
+  width: 1031px;
+  height: 400px;
+  top: 17px;
+  left: 19px;
+  background-color: #17c2ec;
+  border-radius: 50px;
+}
+
+.desktop .group-68 {
+  position: absolute;
+  width: 511px;
+  height: 108px;
+  top: 70px;
+  left: 262px;
+}
+
+.desktop .text-wrapper-48 {
+  position: absolute;
+  top: 79px;
+  left: 0;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-49 {
+  position: absolute;
+  top: 0;
+  left: 107px;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-69 {
+  position: absolute;
+  width: 549px;
+  height: 75px;
+  top: 218px;
+  left: 241px;
+}
+
+.desktop .overlap-18 {
+  position: relative;
+  width: 553px;
+  height: 83px;
+}
+
+.desktop .group-70 {
+  position: absolute;
+  width: 452px;
+  height: 75px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .overlap-group-14 {
+  position: relative;
+  width: 450px;
+  height: 75px;
+  background-color: #ffffff;
+  border-radius: 30px 0px 0px 30px;
+  box-shadow: 0px 4px 4px #0000001a;
+}
+
+.desktop .text-wrapper-50 {
+  width: 100%;
+  height: 100%;
+  padding-left: 20px;       /* відступ від лівого краю */
+  font-size: 18px;          /* або твій розмір */
+  color: rgba(65, 11, 11, 0.25);
+  box-sizing: border-box;   /* щоб padding працював нормально */
+  border: none;
+  outline: none;
+  background: transparent;
+  
+  display: flex;
+  align-items: center;
+}
+.text-wrapper-50::placeholder {
+  font-family: Montserrat;
+
+color: rgba(0, 0, 0, 0.25);
+  font-size: 18px;
+  text-align: left;         /* горизонтально зліва */
+}
+
+.desktop .group-71 {
+  position: absolute;
+  width: 108px;
+  height: 83px;
+  top: 0;
+  left: 445px;
+}
+
+.desktop .footer-text {
+  position: absolute;
+  width: 1294px;
+  height: 50px;
+  top: 542px;
+  left: 67px;
+}
+
+.desktop .group-72 {
+  position: absolute;
+  width: 253px;
+  height: 44px;
+  top: 1px;
+  left: 0;
+}
+
+.desktop .frame-4 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 25px;
+  position: absolute;
+  top: 9px;
+  left: 413px;
+}
+
+.desktop .group-73 {
+  position: relative;
+  width: 78px;
+  height: 29px;
+}
+
+.desktop .group-74 {
+  position: absolute;
+  width: 221px;
+  height: 50px;
+  top: 0;
+  left: 1073px;
+}
+/* Original CSS code should be injected here */
+
+/* Enhanced form elements and interactive components */
+.desktop input,
+.desktop select,
+.desktop button {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+}
+
+.desktop input:focus,
+.desktop select:focus,
+.desktop button:focus {
+  outline: 2px solid #17c2ec;
+  outline-offset: 2px;
+}
+
+.desktop button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+
+.desktop button:active {
+  transform: translateY(0);
+}
+
+.desktop input[type="text"],
+.desktop input[type="email"],
+.desktop input[type="tel"],
+.desktop input[type="date"],
+.desktop select {
+  width: 100%;
+  height: 100%;
+  padding: 0 20px;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+.desktop input::placeholder {
+  color: inherit;
+  opacity: 0.7;
+}
+
+.desktop select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.desktop input[type="date"] {
+  cursor: pointer;
+}
+
+/* Accessibility improvements */
+.desktop [aria-hidden="true"] {
+  pointer-events: none;
+}
+
+.desktop a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+.desktop a:focus {
+  outline: 2px solid #17c2ec;
+  outline-offset: 2px;
+}
+
+/* Form validation styles */
+.desktop input:invalid {
+  border-color: #ff4444;
+}
+
+.desktop input:valid {
+  border-color: #17c2ec;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .desktop {
+    width: 100%;
+    max-width: 100vw;
+  }
+
+  .desktop .overlap-wrapper {
+    width: 100%;
+  }
+
+  .desktop .overlap {
+    width: 100%;
+  }
+
+  .desktop .header {
+    width: calc(100% - 40px);
+    left: 20px;
+  }
+
+  .desktop .frame {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .desktop .group-18 {
+    width: 100%;
+  }
+
+  .desktop .vaccine-types {
+    width: 100%;
+  }
+
+  .desktop .overlap-5,
+  .desktop .results,
+  .desktop .why-get-vaccinated {
+    width: 100%;
+  }
+}
+
+/* Enhanced interactive states */
+
+
+
+/* Enhanced semantic structure */
+.desktop h1,
+.desktop h2,
+.desktop h3,
+.desktop h4 {
+  margin: 0;
+  padding: 0;
+}
+
+.desktop blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+.desktop cite {
+  font-style: normal;
+}
+
+/* Form field enhancements */
+.desktop .text-wrapper-19,
+.desktop .text-wrapper-20,
+.desktop .text-wrapper-27,
+.desktop .text-wrapper-28,
+.desktop .text-wrapper-50 {
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  padding: 20px 26px;
+  box-sizing: border-box;
+}
+
+.desktop .text-wrapper-10,
+.desktop .text-wrapper-12,
+.desktop .text-wrapper-14 {
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Button reset for form elements */
+.desktop .overlap-9 {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.desktop .group-71 {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Navigation enhancements */
+.desktop nav a {
+  display: block;
+  transition: all 0.3s ease;
+}
+
+
+
+/* Skip link for accessibility */
+.desktop .skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #17c2ec;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.desktop .skip-link:focus {
+  top: 6px;
+}
+
+/* Focus management */
+.desktop *:focus-visible {
+  outline: 2px solid #17c2ec;
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  .desktop .header,
+  .desktop .footer,
+  .desktop .group-3,
+  .desktop .get-vaccine-5 {
+    display: none;
+  }
+}
+
